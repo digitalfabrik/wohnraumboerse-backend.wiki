@@ -113,3 +113,23 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36">:heavy_check_mark:, if additionalCosts &gt; 0</td>
   </tr>
 </table>
+
+Example: 
+```javascript
+"formData": {
+		"surname": "Mustermann",
+		"firstName": "Max",
+		"street": "Hauptstraße 13",
+		"plz": 86633,
+		"location": "Neuburg an der Donau",
+		"totalArea": 105,
+		"totalRooms": 4,
+		"ofRooms": ["bath", "child1", "child2", "bed", "kitchen", "hallway"],
+		"baseRent": 680.35,
+		"runningCosts": 30.20,
+		"ofRunningServices": ["heating"],
+		"hotWaterInHeatingCosts": true,
+		"additionalCosts": 0,
+		"ofAdditionalServices": []
+	}
+```
