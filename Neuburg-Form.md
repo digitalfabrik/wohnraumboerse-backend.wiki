@@ -71,6 +71,13 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36">:heavy_check_mark:</td>
   </tr>
   <tr>
+    <td class="tg-us36">moveInDate</td>
+    <td class="tg-us36">Date</td>
+    <td class="tg-us36">format: `YYYY-MM-DD`</td>
+    <td class="tg-us36">The date the rented object is ready for move-in</td>
+    <td class="tg-us36">:heavy_check_mark:</td>
+  </tr>
+  <tr>
     <td class="tg-us36">baseRent</td>
     <td class="tg-us36">number</td>
     <td class="tg-us36">min: 0</td>
