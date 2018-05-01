@@ -127,7 +127,7 @@ Example:
 		"surname": "Mustermann",
 		"firstName": "Max",
 		"street": "Hauptstraße 13",
-		"plz": 86633,
+		"zip": 86633,
 		"location": "Neuburg an der Donau",
 		"totalArea": 105,
 		"totalRooms": 4,
