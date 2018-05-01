@@ -31,7 +31,7 @@ The `formData` field for the form for Neuburg should contain the following value
   <tr>
     <td class="tg-us36">zip</td>
     <td class="tg-us36">number</td>
-    <td class="tg-us36">min: 10000<br>max: 99999</td>
+    <td class="tg-us36">min: 0<br>max: 99999</td>
     <td class="tg-us36">The landlord's zip code</td>
     <td class="tg-us36">:x:</td>
   </tr>
