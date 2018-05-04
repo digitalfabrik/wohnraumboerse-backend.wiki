@@ -41,7 +41,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36"></td>
   </tr>
   <tr>
-    <td class="tg-us36">object</td>
+    <td class="tg-us36"><b>object</b></td>
     <td class="tg-us36">totalArea</td>
     <td class="tg-us36">number</td>
     <td class="tg-us36">min: 0</td>
@@ -81,7 +81,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36"></td>
   </tr>
   <tr>
-    <td class="tg-us36">costs</td>
+    <td class="tg-us36"><b>costs</b></td>
     <td class="tg-us36">baseRent</td>
     <td class="tg-us36">number</td>
     <td class="tg-us36">min: 0</td>
