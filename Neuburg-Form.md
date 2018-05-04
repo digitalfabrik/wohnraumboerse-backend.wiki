@@ -124,19 +124,24 @@ The `formData` field for the form for Neuburg should contain the following value
 Example: 
 ```javascript
 "formData": {
-		"surname": "Mustermann",
-		"firstName": "Max",
-		"street": "Hauptstraße 13",
-		"zip": 86633,
-		"location": "Neuburg an der Donau",
-		"totalArea": 105,
-		"totalRooms": 4,
-		"ofRooms": ["bath", "child1", "child2", "bed", "kitchen", "hallway"],
-		"baseRent": 680.35,
-		"runningCosts": 30.20,
-		"ofRunningServices": ["heating"],
-		"hotWaterInHeatingCosts": true,
-		"additionalCosts": 0,
-		"ofAdditionalServices": []
+		"landlord": {
+			"surname": "Mustermann",
+			"firstName": "Max",
+			"phone": "12342345346"
+		},
+		"object": {
+			"totalArea": 105,
+			"totalRooms": 3,
+			"ofRooms": ["bath", "child1"],
+			"moveInDate": "2018-05-24"
+		},
+		"costs": {
+			"baseRent": 450.30,
+			"runningCosts": 30.20,
+			"ofRunningServices": ["heating"],
+			"hotWaterInHeatingCosts": true,
+			"additionalCosts": 0,
+			"ofAdditionalServices": []
+		}
 	}
 ```
