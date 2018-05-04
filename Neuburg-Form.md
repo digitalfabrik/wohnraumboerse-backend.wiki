@@ -9,7 +9,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <th class="tg-us36">required</th>
   </tr>
   <tr>
-    <td class="tg-us36">landlord</td>
+    <td class="tg-us36"><b>landlord</b></td>
     <td class="tg-us36">surname</td>
     <td class="tg-us36">string</td>
     <td class="tg-us36"></td>
