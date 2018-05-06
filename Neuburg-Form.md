@@ -10,10 +10,10 @@ The `formData` field for the form for Neuburg should contain the following value
   </tr>
   <tr>
     <td class="tg-us36"><b>landlord</b></td>
-    <td class="tg-us36">surname</td>
+    <td class="tg-us36">lastName</td>
     <td class="tg-us36">string</td>
     <td class="tg-us36"></td>
-    <td class="tg-us36">The landlord's surname</td>
+    <td class="tg-us36">The landlord's last name</td>
     <td class="tg-us36"></td>
   </tr>
   <tr>
@@ -21,7 +21,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36">firstName</td>
     <td class="tg-us36">string</td>
     <td class="tg-us36"></td>
-    <td class="tg-us36">The landlord's firstName</td>
+    <td class="tg-us36">The landlord's first name</td>
     <td class="tg-us36"></td>
   </tr>
   <tr>
@@ -41,7 +41,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36"></td>
   </tr>
   <tr>
-    <td class="tg-us36"><b>object</b></td>
+    <td class="tg-us36"><b>accomodation</b></td>
     <td class="tg-us36">totalArea</td>
     <td class="tg-us36">number</td>
     <td class="tg-us36">min: 0</td>
@@ -92,7 +92,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36"></td>
     <td class="tg-us36">runningCosts</td>
     <td class="tg-us36">number</td>
-    <td class="tg-us36">min: 0default: 0</td>
+    <td class="tg-us36">min: 0</td>
     <td class="tg-us36">The running costs of the rented object</td>
     <td class="tg-us36"></td>
   </tr>
