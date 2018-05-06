@@ -108,7 +108,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36"></td>
     <td class="tg-us36">hotWaterInHeatingCosts</td>
     <td class="tg-us36">boolean</td>
-    <td class="tg-us36">default: false</td>
+    <td class="tg-us36"></td>
     <td class="tg-us36">True if hot water is contained in the heating costs</td>
     <td class="tg-us36"></td>
   </tr>
@@ -116,7 +116,7 @@ The `formData` field for the form for Neuburg should contain the following value
     <td class="tg-us36"></td>
     <td class="tg-us36">additionalCosts</td>
     <td class="tg-us36">number</td>
-    <td class="tg-us36">min: 0default: false</td>
+    <td class="tg-us36">min: 0</td>
     <td class="tg-us36">The additional costs for the rented object, if there are any</td>
     <td class="tg-us36"></td>
   </tr>
